@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\123456789\\source\\repos\\PW3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F0C1542-E08C-4A5F-BF33-28C7BD7FC395}|PW3\\PW3.csproj|c:\\users\\123456789\\source\\repos\\pw3\\pw3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F0C1542-E08C-4A5F-BF33-28C7BD7FC395}|PW3\\PW3.csproj|solutionrelative:pw3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\123456789\\source\\repos\\PW3\\PW3\\Program.cs",
+              "RelativeDocumentMoniker": "PW3\\Program.cs",
+              "ToolTip": "C:\\Users\\123456789\\source\\repos\\PW3\\PW3\\Program.cs",
+              "RelativeToolTip": "PW3\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T12:25:21.492Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
